@@ -8,12 +8,7 @@ increment.toString = () => "n => n+1";
 export default function App() {
   return (
     <>
-      <TestCase
-        baseState={0}
-        queue={[increment]}
-        result={[increment(0)]}
-        expected={1}
-      />
+      <TestCase baseState={0} queue={[1, 1, 1]} expected={1} />
       <hr />
       <TestCase
         baseState={0}
